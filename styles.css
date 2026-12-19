@@ -1,0 +1,546 @@
+:root {
+  /* Light Green & Crisp White Academic Palette */
+  --green-dark: #14532d;
+  --green-primary: #16a34a;
+  --green-bright: #22c55e;
+  --green-light: #86efac;
+  --green-soft: #dcfce7;
+  --green-tint: #f2fbf5;
+  --surface-white: #ffffff;
+  --text-dark: #14261c;
+  --text-muted: #435c4d;
+  --border-subtle: #cde5d5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--green-tint);
+  line-height: 1.7;
+}
+
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Top Utility Bar */
+.utility-bar {
+  background-color: var(--green-dark);
+  color: #ecfdf5;
+  font-size: 0.85rem;
+  padding: 0.55rem 0;
+  border-bottom: 2px solid var(--green-bright);
+}
+
+.utility-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badge {
+  font-weight: 600;
+  color: var(--green-light);
+  letter-spacing: 0.04em;
+}
+
+.contact-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.contact-strip a {
+  color: #bbf7d0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-strip a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.divider {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Main Header */
+.site-header {
+  background-color: var(--surface-white);
+  box-shadow: 0 4px 20px rgba(20, 83, 45, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  padding: 1.15rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.brand-logo {
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-text h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.65rem);
+  color: var(--green-dark);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+/* Navigation */
+.main-nav {
+  background: linear-gradient(90deg, var(--green-primary) 0%, var(--green-bright) 100%);
+  border-top: 2px solid var(--green-soft);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 0.9rem 1.25rem;
+  transition: all 0.25s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--green-dark);
+  border-bottom-color: var(--green-dark);
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+.main-nav a.nav-cta {
+  margin-left: auto;
+  background-color: var(--green-dark);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.main-nav a.nav-cta:hover {
+  background-color: var(--green-soft);
+  color: var(--green-dark);
+}
+
+/* About Section: Who we are, Mission, Vision */
+.about-section {
+  padding: 3.5rem 0 2.5rem;
+}
+
+.who-card {
+  background: var(--surface-white);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(20, 83, 45, 0.06);
+  display: flex;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border-subtle);
+}
+
+.accent-bar {
+  width: 8px;
+  background: linear-gradient(180deg, var(--green-primary), var(--green-bright));
+  flex-shrink: 0;
+}
+
+.who-body {
+  padding: 2.25rem 2.5rem;
+}
+
+.who-body h3,
+.info-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  color: var(--green-primary);
+  margin-bottom: 0.85rem;
+}
+
+.who-body p {
+  font-size: 1.05rem;
+  color: var(--text-dark);
+}
+
+/* Mission & Vision Grid */
+.mv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.info-card {
+  background: var(--surface-white);
+  border-radius: 8px;
+  padding: 2.25rem;
+  box-shadow: 0 10px 30px rgba(20, 83, 45, 0.06);
+  border: 1px solid var(--border-subtle);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-top-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+}
+
+.gold-line {
+  background-color: var(--green-primary);
+}
+
+.blue-line {
+  background-color: var(--green-bright);
+}
+
+.mission-list {
+  padding-left: 1.25rem;
+  color: var(--text-dark);
+}
+
+.mission-list li {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.mission-list li::marker {
+  color: var(--green-primary);
+  font-weight: bold;
+}
+
+.vision-quote {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--green-dark);
+  line-height: 1.55;
+  padding-left: 1rem;
+  border-left: 3px solid var(--green-bright);
+}
+
+/* Section Banner (Advisors & Student's Stories) */
+.advisors-section {
+  padding: 1.5rem 0 4.5rem;
+}
+
+.advisors-banner {
+  background: linear-gradient(90deg, var(--green-soft), #bbf7d0);
+  color: var(--green-dark);
+  text-align: center;
+  padding: 1.65rem 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--green-light);
+  border-bottom: 4px solid var(--green-primary);
+  margin-bottom: 2.5rem;
+}
+
+.advisors-banner h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.75rem;
+  letter-spacing: 0.04em;
+}
+
+/* Team of Academic Advisors Stack */
+.advisors-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.advisor-profile {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(20, 83, 45, 0.06);
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+}
+
+.advisor-sidebar {
+  background: linear-gradient(180deg, #f4fcf7 0%, #e4f7eb 100%);
+  border-right: 1px solid var(--border-subtle);
+  padding: 2.25rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.advisor-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--green-bright);
+  box-shadow: 0 6px 18px rgba(20, 83, 45, 0.14);
+  margin-bottom: 1.15rem;
+  background-color: var(--green-soft);
+}
+
+.advisor-sidebar h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--green-dark);
+  margin-bottom: 0.3rem;
+}
+
+.advisor-credentials {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.45rem;
+  line-height: 1.4;
+}
+
+.advisor-title {
+  display: inline-block;
+  background-color: var(--green-soft);
+  color: var(--green-dark);
+  border: 1px solid var(--green-light);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.85rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.advisor-contact {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.advisor-contact a {
+  color: var(--green-primary);
+  text-decoration: none;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.advisor-contact a:hover {
+  text-decoration: underline;
+}
+
+.advisor-statement {
+  padding: 2.25rem 2.75rem;
+  color: var(--text-dark);
+  font-size: 0.98rem;
+}
+
+.advisor-statement .salutation {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--green-dark);
+  margin-bottom: 0.85rem;
+}
+
+.advisor-statement p {
+  margin-bottom: 1.1rem;
+}
+
+.advisor-statement h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--green-primary);
+  margin: 1.35rem 0 0.45rem;
+}
+
+.statement-callout {
+  margin-top: 1.25rem;
+  padding: 0.9rem 1.25rem;
+  background-color: var(--green-tint);
+  border-left: 4px solid var(--green-primary);
+  color: var(--green-dark);
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 0 6px 6px 0;
+}
+
+/* Institutional Motto Strip */
+.motto-strip {
+  margin-top: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.motto-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--green-primary), var(--green-bright), transparent);
+}
+
+.motto-text {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  color: var(--green-dark);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+/* Student's Stories Grid */
+.stories-section {
+  padding: 3.5rem 0 4.5rem;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.story-card {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(20, 83, 45, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-header {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding: 1.5rem 1.75rem;
+  background: linear-gradient(180deg, #f4fcf7 0%, #e4f7eb 100%);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.story-photo {
+  width: 84px;
+  height: 84px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 3px solid var(--green-bright);
+  flex-shrink: 0;
+  background-color: var(--green-soft);
+}
+
+.story-header h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--green-dark);
+  margin-bottom: 0.25rem;
+}
+
+.story-meta {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--green-primary);
+}
+
+.story-body {
+  padding: 1.65rem 1.75rem;
+  font-size: 0.96rem;
+  color: var(--text-dark);
+  line-height: 1.72;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--green-dark);
+  color: #dcfce7;
+  padding: 2.5rem 0;
+  border-top: 4px solid var(--green-bright);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+}
+
+.site-footer h4 {
+  color: var(--green-light);
+  font-family: 'Playfair Display', Georgia, serif;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.site-footer a {
+  color: #bbf7d0;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .mv-grid,
+  .stories-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .advisor-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .advisor-sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .advisor-statement {
+    padding: 1.75rem 1.5rem;
+  }
+
+  .main-nav a.nav-cta {
+    margin-left: 0;
+  }
+}
+
