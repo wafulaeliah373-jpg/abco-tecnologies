@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -12,20 +12,6 @@
 </head>
 
 <body>
-
-	<!-- Top Utility Bar -->
-	<div class="utility-bar">
-		<div class="container utility-inner">
-			<span class="badge">ABCO Technologies Centre</span>
-			<div class="contact-strip">
-				<span>Customer Support Number: <a href="tel:+256774919437">+256774919437</a></span>
-				<span class="divider">|</span>
-				<span>Monday – Saturday 10am to 9pm</span>
-				<span class="divider">|</span>
-				<a href="mailto:Kizito.cosmos@gmail.com">Kizito.cosmos@gmail.com</a>
-			</div>
-		</div>
-	</div>
 
 	<!-- Main Header -->
 	<header class="site-header">
@@ -41,6 +27,14 @@
 		<!-- Navigation Bar (Separate Pages) -->
 		<nav class="main-nav" aria-label="Primary Navigation">
 			<div class="container nav-inner">
+        <button type="button" class="nav-toggle" aria-label="Toggle Navigation">
+          <span class="hamburger-box">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </span>
+          <span class="menu-label">MENU</span>
+        </button>
 				<a href="index.html" class="active">HOME</a>
 				<a href="#about">ABOUT</a>
 				<a href="stories.html">STUDENT'S STORIES</a>
@@ -247,12 +241,18 @@
 			</div>
 			<div>
 				<p>Customer Support Number: <a href="tel:+256774919437">+256774919437</a></p>
-				<p>Monday – Saturday 10am to 9pm</p>
 				<p><a href="mailto:Kizito.cosmos@gmail.com">Kizito.cosmos@gmail.com</a></p>
 			</div>
 		</div>
 	</footer>
 
+  <script>
+    document.querySelectorAll('.nav-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.nav-inner').classList.toggle('open');
+      });
+    });
+  </script>
 </body>
 
 </html> 

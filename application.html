@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APPLICATION FORM — ABACOS ICT TRAINING CENTRE</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Top Utility Bar -->
+    <div class="utility-bar">
+        <div class="container utility-inner">
+            <span class="badge">ABCO Technologies Centre</span>
+            <div class="contact-strip"><span>Customer Support Number: <a href="tel:+256774919437">+256774919437</a></span></div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <img src="logo.png" alt="ABCO Technologies" class="brand-logo" />
+                <div class="brand-text">
+                    <h1>ABCO COMPUTER TRAINING &amp; DEVELOPMENT CENTRE</h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Bar -->
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="container nav-inner">
+        <button type="button" class="nav-toggle" aria-label="Toggle Navigation">
+          <span class="hamburger-box">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </span>
+          <span class="menu-label">MENU</span>
+        </button>
+        <a href="index.html">HOME</a>
+        <a href="index.html#about">ABOUT</a>
+        <a href="stories.html">STUDENT'S STORIES</a>
+        <a href="programmers-stories.html">SCHOLARS' STORIES</a>
+        <a href="program.html">ACADEMIC PROGRAM</a>
+        <a href="application.html" class="active nav-cta">APPLICATION</a>
+      </div>
+    </nav>
+    </header>
+
+    <!-- Main Application Form Container -->
+    <main class="abacos-app-section">
+        <div class="container app-wrapper">
+
+            <!-- Affiliate Banner Card -->
+            <div class="affiliate-card">
+                <div class="affiliate-top">
+                    <img src="logo.png" alt="ABCO Technologies" class="affiliate-logo" />
+                    <div>
+                        <h2>ABACOS ICT TRAINING CENTRE</h2>
+                        <p class="affiliate-motto">“building sustainable skills”</p>
+                    </div>
+                </div>
+                <p class="affiliate-sub">Complete the application form below to enroll in practical ICT courses under
+                    our Academic Sector.</p>
+            </div>
+
+
+            <!-- Main Official Application Form -->
+            <form id="abacosForm" class="official-form-card">
+                <div class="form-title-bar">
+                    <h3>APPLICATION FORM</h3>
+                    <div class="date-field">
+                        <label for="appDate">DATE:</label>
+                        <input type="date" id="appDate" name="appDate" required />
+                    </div>
+                </div>
+
+                <!-- 1. GENERAL INFORMATION (Personal) -->
+                <fieldset class="form-section-box">
+                    <legend>1. GENERAL INFORMATION (Personal)</legend>
+
+                    <div class="grid-3">
+                        <div class="field-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter Full Name" required />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="applicantPhoto">Applicant Photo (Optional)</label>
+                            <input type="file" id="applicantPhoto" name="applicantPhoto" accept="image/*" />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="address">Address *</label>
+                            <input type="text" id="address" name="address" placeholder="Enter Address" required />
+                        </div>
+                    </div>
+
+                    <div class="grid-3">
+                        <div class="field-group">
+                            <label for="village">Village / Cell *</label>
+                            <input type="text" id="village" name="village" placeholder="e.g. Cell 8" required />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="district">District *</label>
+                            <input type="text" id="district" name="district" placeholder="e.g. Ntungamo" required />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="phone">Phone No(s) *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="e.g. +256 7XX XXX XXX" required />
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" />
+                    </div>
+                </fieldset>
+
+                <!-- 2. STATUS IDENTIFICATION -->
+                <fieldset class="form-section-box">
+                    <legend>2. TICK ON THE CATEGORY OF YOUR STATUS IDENTIFICATION AT PRESENT</legend>
+                    <div class="pill-radio-row">
+                        <label class="radio-pill"><input type="radio" name="status" value="Student" checked />
+                            <span>Student</span></label>
+                        <label class="radio-pill"><input type="radio" name="status" value="Professional" />
+                            <span>Professional</span></label>
+                        <label class="radio-pill"><input type="radio" name="status" value="Entrepreneur" />
+                            <span>Entrepreneur</span></label>
+                        <label class="radio-pill"><input type="radio" name="status" value="Casual" />
+                            <span>Casual</span></label>
+                    </div>
+                </fieldset>
+
+                <!-- 3. COMPUTER SKILLS STAGE -->
+                <fieldset class="form-section-box">
+                    <legend>3. AT WHAT STAGE ARE YOU ABOUT COMPUTER SKILLS?</legend>
+                    <div class="pill-radio-row" style="margin-bottom: 1.15rem;">
+                        <label class="radio-pill"><input type="radio" name="skillStage" value="Fresher" checked />
+                            <span>Fresher</span></label>
+                        <label class="radio-pill"><input type="radio" name="skillStage" value="Spectator" />
+                            <span>Spectator</span></label>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="studyGoal">Describe Briefly Your Study Goal Here:</label>
+                        <textarea id="studyGoal" name="studyGoal" rows="3"
+                            placeholder="Tell us what skills you want to achieve..."></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- 4. STUDY PLAN -->
+                <fieldset class="form-section-box">
+                    <legend>4. WHAT IS YOUR STUDY PLAN? (Specify the Time &amp; Days)</legend>
+                    <div class="grid-4">
+                        <div class="field-group">
+                            <label for="weekdayDays">Days (Weekday Program)</label>
+                            <input type="text" id="weekdayDays" name="weekdayDays" placeholder="e.g. Mon - Fri" />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="weekdayFrom">Hours: From</label>
+                            <input type="time" id="weekdayFrom" name="weekdayFrom" />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="weekdayTo">To</label>
+                            <input type="time" id="weekdayTo" name="weekdayTo" />
+                        </div>
+
+                        <div class="field-group">
+                            <label for="weekendFrom">Weekend Program: Hours From</label>
+                            <input type="time" id="weekendFrom" name="weekendFrom" />
+                        </div>
+                    </div>
+
+                    <div class="grid-4">
+                        <div class="field-group">
+                            <label for="weekendTo">Weekend Program: To</label>
+                            <input type="time" id="weekendTo" name="weekendTo" />
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- 5. SELECT YOUR MENU COURSE(S) FROM THE LIST! -->
+                <fieldset class="form-section-box">
+                    <legend>5. SELECT YOUR MENU COURSE(S) FROM THE LIST!</legend>
+
+                    <!-- A. COMPUTER APPLICATIONS -->
+                    <div class="course-category">
+                        <h4>A. COMPUTER APPLICATIONS</h4>
+                        <div class="checkbox-grid-3">
+                            <label class="check-item"><input type="checkbox" name="courses" value="Microsoft Word" />
+                                <span>Microsoft Word</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Microsoft Excel" />
+                                <span>Microsoft Excel</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Microsoft Access" />
+                                <span>Microsoft Access</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="PowerPoint" />
+                                <span>PowerPoint</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Publisher" />
+                                <span>Publisher</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="QuickBooks Accounting" /> <span>QuickBooks Accounting</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Tally ERP Accounting" /> <span>Tally ERP Accounting</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Quicken App." />
+                                <span>Quicken App.</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Google Workspace (Docs & Sheets)" /> <span>Google Workspace (Docs &amp;
+                                    Sheets)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="MYSQL Database" />
+                                <span>MYSQL Database</span></label>
+                        </div>
+                    </div>
+
+                    <!-- B. COMPUTER GRAPHICS & MULTIMEDIA -->
+                    <div class="course-category">
+                        <h4>B. COMPUTER GRAPHICS &amp; MULTIMEDIA</h4>
+                        <div class="checkbox-grid-3">
+                            <label class="check-item"><input type="checkbox" name="courses" value="Adobe Photoshop" />
+                                <span>Adobe Photoshop</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Adobe Illustrator" />
+                                <span>Adobe Illustrator</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Adobe InDesign" />
+                                <span>Adobe InDesign</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="CorelDRAW" />
+                                <span>CorelDRAW</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="Canva Graphics" />
+                                <span>Canva Graphics</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="AutoCAD" />
+                                <span>AutoCAD</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Video Editing (Premiere / CapCut)" /> <span>Video Editing (Premiere /
+                                    CapCut)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="UI/UX Design (Figma)" /> <span>UI/UX Design (Figma)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Programming Graphics" /> <span>Programming Graphics</span></label>
+                        </div>
+                    </div>
+
+                    <!-- C. WEB PROGRAMMING & DEVELOPMENT -->
+                    <div class="course-category">
+                        <h4>C. WEB PROGRAMMING &amp; DEVELOPMENT</h4>
+                        <div class="checkbox-grid-3">
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Static Websites (HTML5 & CSS3 Styling)" /> <span>Static Websites (HTML5 &amp;
+                                    CSS3 Styling)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Dynamic Websites (PHP, JavaScript, Bootstrap)" /> <span>Dynamic Websites
+                                    (PHP, JavaScript, Bootstrap)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="WordPress & CMS Development" /> <span>WordPress &amp; CMS
+                                    Development</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Joomla Web Programming" /> <span>Joomla Web Programming</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="React & Modern Frontend" /> <span>React &amp; Modern Frontend</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="REST APIs & Backend Integration" /> <span>REST APIs &amp; Backend
+                                    Integration</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Git & GitHub Version Control" /> <span>Git &amp; GitHub Version
+                                    Control</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="HTML5 & CSS3" />
+                                <span>HTML5 &amp; CSS3</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="BASH / SHELL SCRIPTING" /> <span>BASH / SHELL SCRIPTING</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="VISUAL BASIC (VBA)" /> <span>VISUAL BASIC (VBA)</span></label>
+
+                        </div>
+                    </div>
+
+                    <!-- D. INTERNET, NETWORKING & CYBERSECURITY -->
+                    <div class="course-category">
+                        <h4>D. INTERNET, NETWORKING &amp; CYBERSECURITY</h4>
+                        <div class="checkbox-grid-3">
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="LAN & Wi-Fi Router Configuration" /> <span>LAN &amp; Wi-Fi Router
+                                    Configuration</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="IP Addressing & Subnetting" /> <span>IP Addressing &amp;
+                                    Subnetting</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Remote Connection & Server Admin" /> <span>Remote Connection &amp; Server
+                                    Admin</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Cloud Computing & Hosting" /> <span>Cloud Computing &amp;
+                                    Hosting</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Computer & Network Security" /> <span>Computer &amp; Network
+                                    Security</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Digital Marketing & E-Commerce" /> <span>Digital Marketing &amp;
+                                    E-Commerce</span></label>
+                        </div>
+                    </div>
+
+                    <!-- E. COMPUTER MAINTENANCE & HARDWARE REPAIR -->
+                    <div class="course-category">
+                        <h4>E. COMPUTER MAINTENANCE &amp; HARDWARE REPAIR</h4>
+                        <div class="checkbox-grid-3">
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Operating Systems (Windows & Linux)" /> <span>Operating Systems (Windows
+                                    &amp; Linux)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Partitioning & Storage Management" /> <span>Partitioning &amp; Storage
+                                    Management</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="PC Hardware Assembly & Troubleshooting" /> <span>PC Hardware Assembly &amp;
+                                    Troubleshooting</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Data Backup, Recovery & Antivirus" /> <span>Data Backup, Recovery &amp;
+                                    Antivirus</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses"
+                                    value="Printer & Office Equipment Setup" /> <span>Printer &amp; Office Equipment
+                                    Setup</span></label>
+                        </div>
+                    </div>
+
+                    <!-- F. PROGRAMMING LANGUAGES -->
+                    <div class="course-category">
+                        <h4>F. PROGRAMMING LANGUAGES</h4>
+                        <div class="checkbox-grid-3">
+                            <label class="check-item"><input type="checkbox" name="courses" value="PYTHON" />
+                                <span>PYTHON</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="JAVASCRIPT" />
+                                <span>JAVASCRIPT</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="JAVA" />
+                                <span>JAVA</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="C++" />
+                                <span>C++</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="C#" />
+                                <span>C#</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="C" />
+                                <span>C</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="PHP" />
+                                <span>PHP</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="KOTLIN" />
+                                <span>KOTLIN</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="SWIFT" />
+                                <span>SWIFT</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="DART (FLUTTER)" />
+                                <span>DART (FLUTTER)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="TYPESCRIPT" />
+                                <span>TYPESCRIPT</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="RUBY" />
+                                <span>RUBY</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="GO (GOLANG)" />
+                                <span>GO (GOLANG)</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="RUST" />
+                                <span>RUST</span></label>
+                            <label class="check-item"><input type="checkbox" name="courses" value="SQL" />
+                                <span>SQL</span></label>
+                        </div>
+                    </div>
+
+                    <!-- G. OTHER CHOICE PROGRAMME OF INTEREST -->
+                    <div class="course-category" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+                        <h4>G. OTHER CHOICE PROGRAMME OF INTEREST</h4>
+                        <div class="field-group">
+                            <label for="otherCourse">List down your other choice programme of interest not on the form
+                                if any:</label>
+                            <input type="text" id="otherCourse" name="otherCourse"
+                                placeholder="Specify any additional ICT course..." />
+                        </div>
+                    </div>
+
+                </fieldset>
+
+                <!-- Bottom Motto & Action Buttons -->
+                <div class="form-bottom-cta">
+                    <p class="priority-motto">“HANDS ON IS OUR PRIORITY”</p>
+                    <div class="bottom-buttons">
+                        <button type="submit" class="btn-submit">Submit ABACOS Application</button>
+                        <a href="program.html" class="btn-secondary-link">Back to Academic Sector</a>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </main>
+  <!-- Footer -->
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>ABCO COMPUTER TRAINING &amp; DEVELOPMENT CENTRE</h4>
+        <p>ABCO Technologies Centre &mdash; Building sustainable skills.</p>
+        <p class="footer-loc">Location: Near Old DFCU Bank, Ntungamo Municipality, Uganda</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home &amp; About</a></li>
+          <li><a href="stories.html">Student's Stories</a></li>
+          <li><a href="programmers-stories.html">Scholars' Stories</a></li>
+          <li><a href="program.html">Academic Program</a></li>
+          <li><a href="application.html">Application Form</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Admissions &amp; Support</h4>
+        <p>Customer Support: <a href="tel:+256774919437">+256774919437</a></p>
+        <p>Hours: Monday &mdash; Saturday, 10:00 AM &mdash; 9:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ABCO Computer Training &amp; Development Centre. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+    <!-- Form Submission Script -->
+    <script>
+        document.getElementById("appDate").valueAsDate = new Date();
+
+        const params = new URLSearchParams(window.location.search);
+        const preselect = params.get("course");
+        if (preselect) {
+            document.querySelectorAll('input[name="courses"]').forEach(cb => {
+                if (cb.value.toLowerCase() === preselect.toLowerCase()) {
+                    cb.checked = true;
+                }
+            });
+        }
+
+        document.getElementById("abacosForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const dateVal = document.getElementById("appDate").value;
+            const name = document.getElementById("fullName").value.trim();
+            const address = document.getElementById("address").value.trim();
+            const village = document.getElementById("village").value.trim();
+            const district = document.getElementById("district").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const email = document.getElementById("email").value.trim() || "N/A";
+            const status = document.querySelector('input[name="status"]:checked')?.value || "N/A";
+            const stage = document.querySelector('input[name="skillStage"]:checked')?.value || "N/A";
+            const goal = document.getElementById("studyGoal").value.trim() || "N/A";
+            const days = document.getElementById("weekdayDays").value.trim() || "N/A";
+            const wFrom = document.getElementById("weekdayFrom").value || "--:--";
+            const wTo = document.getElementById("weekdayTo").value || "--:--";
+            const wkFrom = document.getElementById("weekendFrom").value || "--:--";
+            const wkTo = document.getElementById("weekendTo").value || "--:--";
+
+            const selectedCourses = Array.from(document.querySelectorAll('input[name="courses"]:checked'))
+                .map(cb => cb.value);
+            const other = document.getElementById("otherCourse").value.trim();
+            if (other) selectedCourses.push("Other: " + other);
+
+            if (selectedCourses.length === 0) {
+                alert("Please select at least one course from Section 5 before submitting.");
+                return;
+            }
+
+            const message =
+                `*ABACOS ICT TRAINING CENTRE - APPLICATION*%0A` +
+                `*Date:* ${encodeURIComponent(dateVal)}%0A%0A` +
+                `*1. PERSONAL INFO*%0A` +
+                `• *Name:* ${encodeURIComponent(name)}%0A` +
+                `• *Address:* ${encodeURIComponent(address)} (${encodeURIComponent(village)}, ${encodeURIComponent(district)})%0A` +
+                `• *Phone:* ${encodeURIComponent(phone)}%0A` +
+                `• *Email:* ${encodeURIComponent(email)}%0A%0A` +
+                `*2. STATUS:* ${encodeURIComponent(status)}%0A` +
+                `*3. COMPUTER STAGE:* ${encodeURIComponent(stage)}%0A` +
+                `• *Study Goal:* ${encodeURIComponent(goal)}%0A%0A` +
+                `*4. STUDY PLAN*%0A` +
+                `• *Weekday:* ${encodeURIComponent(days)} (${wFrom} - ${wTo})%0A` +
+                `• *Weekend:* ${wkFrom} - ${wkTo}%0A%0A` +
+                `*5. SELECTED COURSES*%0A` +
+                selectedCourses.map(c => `✓ ${encodeURIComponent(c)}`).join("%0A");
+
+            window.open(`https://wa.me{message}`, "_blank");
+        });
+    </script>
+
+  <script>
+    document.querySelectorAll('.nav-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.nav-inner').classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+
+</html>
