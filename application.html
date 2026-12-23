@@ -44,10 +44,11 @@
           <span class="menu-label">MENU</span>
         </button>
         <a href="index.html">HOME</a>
-        <a href="index.html#about">ABOUT</a>
+        <a href="about.html">ABOUT</a>
         <a href="stories.html">STUDENT'S STORIES</a>
         <a href="programmers-stories.html">SCHOLARS' STORIES</a>
         <a href="program.html">ACADEMIC PROGRAM</a>
+        <a href="partnerships.html">PARTNERSHIPS</a>
         <a href="application.html" class="active nav-cta">APPLICATION</a>
       </div>
     </nav>
@@ -383,6 +384,7 @@
                     <p class="priority-motto">“HANDS ON IS OUR PRIORITY”</p>
                     <div class="bottom-buttons">
                         <button type="submit" class="btn-submit">Submit ABACOS Application</button>
+            <button type="button" id="appEmailBtn" class="btn-secondary-link" style="border: none; cursor: pointer;">Submit via Official Email</button>
                         <a href="program.html" class="btn-secondary-link">Back to Academic Sector</a>
                     </div>
                 </div>
@@ -398,7 +400,7 @@
       <div>
         <h4>ABCO COMPUTER TRAINING &amp; DEVELOPMENT CENTRE</h4>
         <p>ABCO Technologies Centre &mdash; Building sustainable skills.</p>
-        <p class="footer-loc">Location: Near Old DFCU Bank, Ntungamo Municipality, Uganda</p>
+        <p class="footer-loc">Location: Rukutana Building, Mbarara&ndash;Kabale Road (Opposite Former Crane Bank), Ntungamo Municipality, Uganda</p>
       </div>
       <div>
         <h4>Quick Links</h4>
@@ -407,13 +409,15 @@
           <li><a href="stories.html">Student's Stories</a></li>
           <li><a href="programmers-stories.html">Scholars' Stories</a></li>
           <li><a href="program.html">Academic Program</a></li>
-          <li><a href="application.html">Application Form</a></li>
+          <li><a href="partnerships.html">PARTNERSHIPS</a>
+        <a href="application.html">Application Form</a></li>
         </ul>
       </div>
       <div>
         <h4>Campus Hours &amp; Admissions</h4>
         <p>Monday &ndash; Saturday: 10:00 AM &ndash; 9:00 PM</p>
-        <p style="margin-top: 0.75rem;"><a href="application.html" class="btn-footer-cta">Enroll Online &rarr;</a></p>
+        <p style="margin-top: 0.75rem;"><a href="partnerships.html">PARTNERSHIPS</a>
+        <a href="application.html" class="btn-footer-cta">Enroll Online &rarr;</a></p>
       </div>
     </div>
     <div class="footer-bottom">
@@ -485,13 +489,39 @@
 
             window.open(`https://wa.me{message}`, "_blank");
         });
-    </script>
+    document.getElementById("appEmailBtn").addEventListener("click", function () {
+      const form = document.getElementById("abacosForm");
+      if (!form.reportValidity()) return;
+      const name = document.getElementById("fullName").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const courses = Array.from(document.querySelectorAll('input[name="courses"]:checked')).map(cb => cb.value);
+      const other = document.getElementById("otherCourse").value.trim();
+      if (other) courses.push("Other: " + other);
+      if (courses.length === 0) { alert("Please select at least one course before submitting."); return; }
+      const subject = encodeURIComponent("New Course Application - " + name);
+      const body = encodeURIComponent("Applicant: " + name + "\nPhone: " + phone + "\nCourses: " + courses.join(", "));
+      window.location.href = `mailto:infor.abcotech@https://gmail.com{subject}&body=${body}`;
+    });
+  </script>
 
   <script>
     document.querySelectorAll('.nav-toggle').forEach(btn => {
       btn.addEventListener('click', () => {
         btn.closest('.nav-inner').classList.toggle('open');
       });
+    });
+    document.getElementById("appEmailBtn").addEventListener("click", function () {
+      const form = document.getElementById("abacosForm");
+      if (!form.reportValidity()) return;
+      const name = document.getElementById("fullName").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const courses = Array.from(document.querySelectorAll('input[name="courses"]:checked')).map(cb => cb.value);
+      const other = document.getElementById("otherCourse").value.trim();
+      if (other) courses.push("Other: " + other);
+      if (courses.length === 0) { alert("Please select at least one course before submitting."); return; }
+      const subject = encodeURIComponent("New Course Application - " + name);
+      const body = encodeURIComponent("Applicant: " + name + "\nPhone: " + phone + "\nCourses: " + courses.join(", "));
+      window.location.href = `mailto:infor.abcotech@https://gmail.com{subject}&body=${body}`;
     });
   </script>
 </body>
